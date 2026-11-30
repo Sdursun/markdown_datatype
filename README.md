@@ -7,16 +7,15 @@ with colours, pictures and links, not plain text with stars and hashes.
 
 ![A Markdown document in MultiView](screenshots/markdown-text.png)
 
-## Status
+## Download
 
-| Version | Where | Notes |
-|---|---|---|
-| **1.0** | [Aminet: util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt) | the released version |
-| **1.1.1** | [`test/markdown_dt-1.1.1-test.lha`](test/markdown_dt-1.1.1-test.lha) in this repository | test version |
-| **1.2.1** | in preparation | everything below; the screenshots are from it |
+markdown.datatype is on Aminet:
+[util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt).
+Version **1.2.1**, with everything below, is being prepared and will be
+published there; the screenshots are from it.
 
-If you try a test version, please tell me what you see: open an issue here,
-or write to the address in the ReadMe of the package.
+If something looks wrong, please tell me: open an issue here, or write to
+the address in the ReadMe of the package.
 
 ## What it shows
 
@@ -81,18 +80,14 @@ settings are a text file too).
 The ReadMe in the package has the details, and what happens when something
 is missing.
 
-## Installing the test version
+## Installing
 
-1. Download [`test/markdown_dt-1.1.1-test.lha`](test/markdown_dt-1.1.1-test.lha)
-   and unpack it on the Amiga.
-2. Double-click `Install-markdown_dt`, or, when 1.0 or 1.1 is installed
-   already, copy `Classes/DataTypes/markdown.datatype` over the one in
-   `SYS:Classes/DataTypes/`.
-3. **Reboot.** The old version stays in memory until you do.
-4. `Version SYS:Classes/DataTypes/markdown.datatype FULL` says
-   `markdown.datatype 1.1.1 (25/11/26)`.
-
-Then open `Demo/Demo.md` of the package in MultiView.
+Unpack the archive from Aminet on the Amiga and double-click
+`Install-markdown_dt`. It checks the requirements, installs the datatype
+and the icon for `.md` files (from 1.2.1 on also MarkdownPrefs), and can
+remove them again.
+**Reboot** afterwards: an older version stays in memory until you do. Then
+open `Demo/Demo.md` of the package in MultiView.
 
 ## Reporting a problem
 
@@ -103,12 +98,25 @@ installed.
 
 ## Licence
 
-markdown.datatype is freeware. You may use it and pass the complete,
-unchanged package on; it must not be sold. There is no warranty of any kind.
-The source code is not part of this repository.
+markdown.datatype and MarkdownPrefs are **freeware**. You may use them free
+of charge and pass the complete, unchanged package on; it must not be sold
+or be part of a product that is sold without my permission. There is no
+warranty of any kind: you use them at your own risk. The source code is not
+published.
 
-utf8rastport.library and EmojiGear are by krabobmkd and are not part of the
-package.
+This repository holds only this README and the screenshots; the program is
+distributed through Aminet. The screenshots and the README may be shown to
+present the program, for example in software catalogues and reviews.
+
+Not part of the package, each with its own licence:
+
+- utf8rastport.library and EmojiGear, by krabobmkd
+- MUI (muimaster.library), by Stefan Stuntz and the MUI team, needed only
+  for MarkdownPrefs
+- AmiSSL and openurl.library, used when they are installed
+- the TrueType fonts (DejaVu, Noto Color Emoji)
+
+The pictures of the demo document and the icons are drawn for this package.
 
 Copyright © 2026 Serkan Dursun
 
