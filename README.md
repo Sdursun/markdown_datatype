@@ -12,66 +12,49 @@ with colours, pictures and links, not plain text with stars and hashes.
 | Version | Where | Notes |
 |---|---|---|
 | **1.0** | [Aminet: util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt) | the released version |
-| **1.1.1** | [`test/markdown_dt-1.1.1-test.lha`](test/markdown_dt-1.1.1-test.lha) in this repository | **test version**, not released yet |
+| **1.1.1** | [`test/markdown_dt-1.1.1-test.lha`](test/markdown_dt-1.1.1-test.lha) in this repository | test version |
+| **1.2.1** | in preparation | everything below; the screenshots are from it |
 
-1.1.1 is here for the people who are testing it. When they say it is all
-right, it goes to Aminet. If you try it, please tell me what you see: open an
-issue here, or write to the address in the ReadMe of the package.
+If you try a test version, please tell me what you see: open an issue here,
+or write to the address in the ReadMe of the package.
 
 ## What it shows
 
-- Headings in three sizes, **bold**, *italic*, ~~struck out~~, `code`
-- Bullet lists, numbered lists and task lists, nested
-- Quotes and GitHub alerts (`> [!NOTE]`, `[!TIP]`, `[!IMPORTANT]`,
-  `[!WARNING]`, `[!CAUTION]`)
+- Headings in six levels, **bold**, *italic*, ~~struck out~~, `code`,
+  keys (`<kbd>`), `<mark>`, `<ins>`, `<sup>`, `<sub>`
+- Bullet, numbered and task lists, nested (`1.` / `i.` / `a.` as on GitHub)
+- Quotes, also inside list items, and GitHub alerts (`> [!NOTE]`, `[!TIP]`,
+  `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`)
 - Code blocks with syntax colours (C/C++, Python, JavaScript/TypeScript,
-  Java/C#, Rust, Go, shell, SQL, Lua, PHP, 68k assembler) and a "Copy" button
-- Tables with column alignment
-- Pictures (PNG, JPEG and whatever your picture datatypes read), scaled to
-  the window, also `<img src width>` and `<p align="center">`
-- Links: a web address opens the browser (openurl.library), `#heading`
-  scrolls to the heading, a link to another `.md` file opens it in a new
-  MultiView window
+  Java/C#, Rust, Go, shell, SQL, Lua, PHP, 68k assembler) and a "Copy"
+  button; long lines wrapped with a mark
+- Tables with column alignment, and HTML `<table>`s
+- Pictures (PNG with alpha, JPEG and whatever your picture datatypes read),
+  scaled to the window, centred or in a line of text (badges, icons), also
+  as links; **pictures from the web** (http, and https with AmiSSL 5)
+- Links: web addresses open your browser (openurl.library, or a browser you
+  name), `#heading` and HTML anchors scroll, `other.md#heading` opens the
+  file at the heading, e-mail addresses, and links to programs (they ask
+  before they start the program)
+- `<details>` that open and close with a click, footnotes `[^1]`
+- Text can be marked with the mouse, word by word, and copied as plain text
+  with MultiView's "Copy"
 - Entities, `:emoji:` short codes and, with TrueType fonts, colour emoji
-- Some HTML: `<b> <i> <code> <kbd> <a href> <img> <br> <p align> <h1>`..`<h6>`
+- A preferences program, **MarkdownPrefs** (MUI)
 
 | | |
 |---|---|
-| ![Lists](screenshots/markdown-lists.png) | ![Tables and code](screenshots/markdown-tables-code.png) |
-| ![Pictures](screenshots/markdown-pictures.png) | ![Alerts and links](screenshots/markdown-alerts-links.png) |
+| ![Lists](screenshots/markdown-lists.png) | ![Tables](screenshots/markdown-tables.png) |
+| ![Code](screenshots/markdown-code.png) | ![Pictures](screenshots/markdown-pictures.png) |
+| ![Pictures in a line of text](screenshots/markdown-inline-pictures.png) | ![Quotes and alerts](screenshots/markdown-alerts.png) |
+| ![Links](screenshots/markdown-links.png) | ![Folding and footnotes](screenshots/markdown-folding.png) |
+| ![Marked text](screenshots/markdown-selection.png) | ![MarkdownPrefs](screenshots/markdownprefs.png) |
 
-The screenshots are from version 1.0.
+The screenshots show `Demo/Demo.md` of the package in MultiView, on AmigaOS
+3.2.3 (WinUAE, Picasso96).
 
-## New in 1.1.1 (test version)
-
-Since 1.0:
-
-- Links to HTML anchors: `[text](#name)` goes to the tag with `id="name"` or
-  `name="name"` (`<a id="name"></a>`, `<h2 id="name">` ...), as many
-  documents on GitHub use them.
-- Lines can be marked with the mouse and copied as plain text with
-  MultiView's "Copy". "Copy", "Save As" and "Clear Selected" are enabled in
-  MultiView's menus (in 1.0 they were greyed out).
-- Closer to GitHub:
-  - code, `**bold**` and links in one heading; code in headings is drawn at
-    the size of the heading
-  - emphasis markers without a partner (`made with ***.`) stay text
-  - links to a file in the parent drawer (`../file.md`)
-  - links to the second heading of the same name (`#name-1`)
-  - `1. [x]` keeps its number
-  - `[!note]` in small letters is an alert
-  - all Latin-1 named entities (`&auml;`), Greek letters, mathematical signs
-- The "i" in H2 headings has its dot again.
-- With system fonts (`TTF=0`), the numbers of a list were missing when the
-  font is wide.
-
-Known differences from GitHub that are planned for 1.2: HTML tables
-(`<table>`), `file.md#heading` (the file opens at the top), lazy continuation
-of quotes, quotes and code blocks inside list items, `<div align="right">`,
-`~single tilde~`, e-mail addresses as links, `<sup> <sub> <ins> <mark>`.
-
-Not supported: printing, footnotes, opening and closing `<details>`, pictures
-in the middle of a line of text, pictures from the web, math, mermaid.
+Not supported: printing, math, mermaid (shown as code), SVG pictures (unless
+you have a datatype for them).
 
 ## Requirements
 
@@ -91,7 +74,9 @@ For the full display:
 - picture.datatype 43 or newer and the datatypes of the picture formats
 - A graphics card screen (RTG) in 15 bit or more is recommended
 
-Optional: openurl.library for web links.
+Optional: openurl.library for web links; a TCP/IP stack, and AmiSSL 5 for
+https, for pictures from the web; MUI 3.8 or newer for MarkdownPrefs (the
+settings are a text file too).
 
 The ReadMe in the package has the details, and what happens when something
 is missing.
