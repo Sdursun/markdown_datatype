@@ -13,10 +13,9 @@ markdown.datatype is on Aminet:
 [util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt)
 (version 1.0).
 
-Version **1.2.1**, with everything below, is here as a
-[pre-release](https://github.com/Sdursun/markdown_datatype/releases) for
-testers. It goes to Aminet when the testers are happy with it. The
-screenshots are from it.
+Version **1.2.1**, with everything below, is here:
+[Releases](https://github.com/Sdursun/markdown_datatype/releases/latest)
+(`markdown_dt.lha`). It goes to Aminet too. The screenshots are from it.
 
 If something looks wrong, please tell me: open an issue here, or write to
 the address in the ReadMe of the package.
@@ -90,7 +89,7 @@ is missing.
 
 ## Installing
 
-Unpack the archive from Aminet on the Amiga and double-click
+Unpack the archive (from Releases or Aminet) on the Amiga and double-click
 `Install-markdown_dt`. It checks the requirements, installs the datatype,
 the icon for `.md` files, MarkdownPrefs, and (from 1.2.1 on)
 freetype2.library, harfbuzz.library and the fonts, and can remove the
@@ -114,7 +113,7 @@ warranty of any kind: you use them at your own risk. The source code is not
 published.
 
 This repository holds only this README and the screenshots; the program is
-distributed through Aminet. The screenshots and the README may be shown to
+distributed as an archive, in Releases here and on Aminet. The screenshots and the README may be shown to
 present the program, for example in software catalogues and reviews.
 
 In the package, each under its own licence (the drawer `Licences`):
