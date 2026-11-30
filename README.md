@@ -71,9 +71,9 @@ In the package (from 1.2.1), installed with it:
 - **freetype2.library** and **harfbuzz.library** from AAText (TrueType
   text, colour emoji, emoji sequences); the installer copies them only when
   the installed ones are older, the 68060 builds on a 68060 with FPU
-- The fonts DejaVuSans, DejaVuSansMono and Twemoji Mozilla, copied to
-  `FONTS:_ttf/` when they are not there (`NotoColorEmoji32.ttf` is used if
-  you have it)
+- The fonts DejaVuSans, DejaVuSansMono, NotoColorEmoji32 (Noto Color
+  Emoji at 32 pixels, as in EmojiGear) and Twemoji Mozilla, copied to
+  `FONTS:_ttf/` when they are not there
 
 For the full display:
 
@@ -121,8 +121,10 @@ In the package, each under its own licence (the drawer `Licences`):
 - freetype2.library and harfbuzz.library from AAText, built on FreeType
   2.15 and HarfBuzz 15.1. Portions of this software are copyright (C) 2026
   The FreeType Project (https://freetype.org). All rights reserved.
-- the DejaVu fonts, and Twemoji Mozilla (Mozilla; Twemoji graphics by
-  Twitter, CC-BY 4.0)
+- the DejaVu fonts; Noto Color Emoji (Copyright 2013 Google Inc., SIL
+  Open Font License 1.1; the 32 pixel file of EmojiGear by krabobmkd; Noto
+  is a trademark of Google Inc.); Twemoji Mozilla (Mozilla; Twemoji
+  graphics by Twitter, CC-BY 4.0)
 - CompareVersion from AAText (MIT)
 
 Not part of the package:
