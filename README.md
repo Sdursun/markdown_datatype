@@ -10,9 +10,13 @@ with colours, pictures and links, not plain text with stars and hashes.
 ## Download
 
 markdown.datatype is on Aminet:
-[util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt).
-Version **1.2.1**, with everything below, is being prepared and will be
-published there; the screenshots are from it.
+[util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt)
+(version 1.0).
+
+Version **1.2.1**, with everything below, is here as a
+[pre-release](https://github.com/Sdursun/markdown_datatype/releases) for
+testers. It goes to Aminet when the testers are happy with it. The
+screenshots are from it.
 
 If something looks wrong, please tell me: open an issue here, or write to
 the address in the ReadMe of the package.
@@ -38,7 +42,8 @@ the address in the ReadMe of the package.
 - `<details>` that open and close with a click, footnotes `[^1]`
 - Text can be marked with the mouse, word by word, and copied as plain text
   with MultiView's "Copy"
-- Entities, `:emoji:` short codes and, with TrueType fonts, colour emoji
+- Entities, `:emoji:` short codes, TrueType text and colour emoji; flags,
+  skin tones and families are one picture (FreeType and HarfBuzz)
 - A preferences program, **MarkdownPrefs** (MUI)
 
 | | |
@@ -62,14 +67,17 @@ Needed:
 - AmigaOS 3.2 or newer (developed and tested on 3.2.3)
 - 68020 or better
 
+In the package (from 1.2.1), installed with it:
+
+- **freetype2.library** and **harfbuzz.library** from AAText (TrueType
+  text, colour emoji, emoji sequences); the installer copies them only when
+  the installed ones are older, the 68060 builds on a 68060 with FPU
+- The fonts DejaVuSans, DejaVuSansMono and Twemoji Mozilla, copied to
+  `FONTS:_ttf/` when they are not there (`NotoColorEmoji32.ttf` is used if
+  you have it)
+
 For the full display:
 
-- **utf8rastport.library** from
-  [EmojiGear](https://github.com/krabobmkd/EmojiGear) by krabobmkd (TrueType
-  text and colour emoji). Without it the datatype uses the system fonts:
-  headings are not larger and there are no emoji.
-- TrueType fonts in `FONTS:_ttf/`: `DejaVuSans.ttf`, `DejaVuSansMono.ttf`,
-  and `NotoColorEmoji32.ttf` for emoji
 - picture.datatype 43 or newer and the datatypes of the picture formats
 - A graphics card screen (RTG) in 15 bit or more is recommended
 
@@ -83,9 +91,10 @@ is missing.
 ## Installing
 
 Unpack the archive from Aminet on the Amiga and double-click
-`Install-markdown_dt`. It checks the requirements, installs the datatype
-and the icon for `.md` files (from 1.2.1 on also MarkdownPrefs), and can
-remove them again.
+`Install-markdown_dt`. It checks the requirements, installs the datatype,
+the icon for `.md` files, MarkdownPrefs, and (from 1.2.1 on)
+freetype2.library, harfbuzz.library and the fonts, and can remove the
+datatype again.
 **Reboot** afterwards: an older version stays in memory until you do. Then
 open `Demo/Demo.md` of the package in MultiView.
 
@@ -93,8 +102,8 @@ open `Demo/Demo.md` of the package in MultiView.
 
 The most useful report has three things: the Markdown (a few lines are
 enough), what GitHub shows, and what the datatype shows. Please add your
-AmigaOS version, the screen mode, and whether utf8rastport.library is
-installed.
+AmigaOS version, the screen mode, and the output of
+`Version LIBS:freetype2.library FULL`.
 
 ## Licence
 
@@ -108,13 +117,20 @@ This repository holds only this README and the screenshots; the program is
 distributed through Aminet. The screenshots and the README may be shown to
 present the program, for example in software catalogues and reviews.
 
-Not part of the package, each with its own licence:
+In the package, each under its own licence (the drawer `Licences`):
 
-- utf8rastport.library and EmojiGear, by krabobmkd
+- freetype2.library and harfbuzz.library from AAText, built on FreeType
+  2.15 and HarfBuzz 15.1. Portions of this software are copyright (C) 2026
+  The FreeType Project (https://freetype.org). All rights reserved.
+- the DejaVu fonts, and Twemoji Mozilla (Mozilla; Twemoji graphics by
+  Twitter, CC-BY 4.0)
+- CompareVersion from AAText (MIT)
+
+Not part of the package:
+
 - MUI (muimaster.library), by Stefan Stuntz and the MUI team, needed only
   for MarkdownPrefs
 - AmiSSL and openurl.library, used when they are installed
-- the TrueType fonts (DejaVu, Noto Color Emoji)
 
 The pictures of the demo document and the icons are drawn for this package.
 
