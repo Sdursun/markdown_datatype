@@ -1,6 +1,7 @@
 # markdown.datatype
 
-A datatype for Markdown documents (`.md`, `.markdown`) on **AmigaOS 3.2**.
+A datatype for Markdown documents (`.md`, `.markdown`) on **AmigaOS 3.2**
+(68020 or better) and **AmigaOS 4.1** (native PowerPC).
 MultiView, and every other program that uses datatypes, shows such files the
 way GitHub or the preview of VS Code show them: headings, lists, tables, code
 with colours, pictures and links, not plain text with stars and hashes.
@@ -9,13 +10,17 @@ with colours, pictures and links, not plain text with stars and hashes.
 
 ## Download
 
-markdown.datatype is on Aminet:
-[util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt)
-(version 1.0).
+The current version is **1.3.1**, in
+[Releases](https://github.com/Sdursun/markdown_datatype/releases/latest):
 
-Version **1.2.1**, with everything below, is here:
-[Releases](https://github.com/Sdursun/markdown_datatype/releases/latest)
-(`markdown_dt.lha`). It goes to Aminet too. The screenshots are from it.
+| System | Archive |
+|---|---|
+| AmigaOS 3.2, 68020 or better | `markdown_dt.lha` |
+| AmigaOS 4.1, PowerPC | `markdown_dt_os4.lha` |
+
+It goes to Aminet too, where
+[util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt)
+is the version for AmigaOS 3.2.
 
 If something looks wrong, please tell me: open an issue here, or write to
 the address in the ReadMe of the package.
@@ -41,9 +46,11 @@ the address in the ReadMe of the package.
 - `<details>` that open and close with a click, footnotes `[^1]`
 - Text can be marked with the mouse, word by word, and copied as plain text
   with MultiView's "Copy"
+- MultiView's "Find...", "Find Next" and "Find Previous" find text
+  everywhere in the document, also in code, tables and picture descriptions
 - Entities, `:emoji:` short codes, TrueType text and colour emoji; flags,
   skin tones and families are one picture (FreeType and HarfBuzz)
-- A preferences program, **MarkdownPrefs** (MUI)
+- A preferences program, **MarkdownPrefs** (MUI; ReAction on AmigaOS 4)
 
 | | |
 |---|---|
@@ -52,21 +59,45 @@ the address in the ReadMe of the package.
 | ![Pictures in a line of text](screenshots/markdown-inline-pictures.png) | ![Quotes and alerts](screenshots/markdown-alerts.png) |
 | ![Links](screenshots/markdown-links.png) | ![Folding and footnotes](screenshots/markdown-folding.png) |
 | ![Marked text](screenshots/markdown-selection.png) | ![MarkdownPrefs](screenshots/markdownprefs.png) |
+| ![Search](screenshots/markdown-search.png) | |
 
 The screenshots show `Demo/Demo.md` of the package in MultiView, on AmigaOS
 3.2.3 (WinUAE, Picasso96).
+
+## AmigaOS 4
+
+The AmigaOS 4 version is a native PowerPC program from the same source and
+shows the same. FreeType, HarfBuzz and PNG support are built in, so there are
+no libraries to install. Web and e-mail links open the programs chosen in
+`Prefs/URL`, and MarkdownPrefs is a native ReAction program.
+
+| | |
+|---|---|
+| ![AmigaOS 4: text and tables](screenshots/os4-text.png) | ![AmigaOS 4: pictures](screenshots/os4-pictures.png) |
+| ![AmigaOS 4: MarkdownPrefs](screenshots/os4-markdownprefs.png) | |
+
+Tested on AmigaOS 4.1 Final Edition Update 3 (QEMU, Pegasos 2) with MultiView
+53.9, not yet on a real PowerPC machine: reports from one are very welcome.
 
 Not supported: printing, math, mermaid (shown as code), SVG pictures (unless
 you have a datatype for them).
 
 ## Requirements
 
+### AmigaOS 4.1
+
+AmigaOS 4.1 on PowerPC, with its fonts DejaVuSans and DejaVuSansMono and its
+picture datatypes. The emoji font is in the package. Optional: AmiSSL for
+pictures from https addresses, DefIcons for the icon of `.md` files.
+
+### AmigaOS 3.2
+
 Needed:
 
 - AmigaOS 3.2 or newer (developed and tested on 3.2.3)
 - 68020 or better
 
-In the package (from 1.2.1), installed with it:
+In the package, installed with it:
 
 - **freetype2.library** and **harfbuzz.library** from AAText (TrueType
   text, colour emoji, emoji sequences); the installer copies them only when
@@ -91,8 +122,8 @@ is missing.
 
 Unpack the archive (from Releases or Aminet) on the Amiga and double-click
 `Install-markdown_dt`. It checks the requirements, installs the datatype,
-the icon for `.md` files, MarkdownPrefs, and (from 1.2.1 on)
-freetype2.library, harfbuzz.library and the fonts, and can remove the
+the icon for `.md` files, MarkdownPrefs, the fonts that are missing and (on
+AmigaOS 3.2) freetype2.library and harfbuzz.library, and can remove the
 datatype again.
 **Reboot** afterwards: an older version stays in memory until you do. Then
 open `Demo/Demo.md` of the package in MultiView.
@@ -102,7 +133,7 @@ open `Demo/Demo.md` of the package in MultiView.
 The most useful report has three things: the Markdown (a few lines are
 enough), what GitHub shows, and what the datatype shows. Please add your
 AmigaOS version, the screen mode, and the output of
-`Version LIBS:freetype2.library FULL`.
+`Version LIBS:freetype2.library FULL` (AmigaOS 3.2).
 
 ## Licence
 
@@ -126,6 +157,8 @@ In the package, each under its own licence (the drawer `Licences`):
   is a trademark of Google Inc.); Twemoji Mozilla (Mozilla; Twemoji
   graphics by Twitter, CC-BY 4.0)
 - CompareVersion from AAText (MIT)
+- in the AmigaOS 4 version, built in: FreeType 2.14.3, HarfBuzz 14.2.1,
+  libpng 1.6.58 and zlib 1.3.2
 
 Not part of the package:
 
