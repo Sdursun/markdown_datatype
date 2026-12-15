@@ -10,17 +10,15 @@ with colours, pictures and links, not plain text with stars and hashes.
 
 ## Download
 
-The current version is **1.3.1**, in
-[Releases](https://github.com/Sdursun/markdown_datatype/releases/latest):
+The current version is **1.3.1**:
 
-| System | Archive |
-|---|---|
-| AmigaOS 3.2, 68020 or better | `markdown_dt.lha` |
-| AmigaOS 4.1, PowerPC | `markdown_dt_os4.lha` |
+| System | GitHub | Aminet |
+|---|---|---|
+| AmigaOS 3.2, 68020 or better | [markdown_dt.lha](https://github.com/Sdursun/markdown_datatype/releases/latest/download/markdown_dt.lha) | [util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt) |
+| AmigaOS 4.1, PowerPC | [markdown_dt_os4.lha](https://github.com/Sdursun/markdown_datatype/releases/latest/download/markdown_dt_os4.lha) | [util/dtype/markdown_dt_os4](https://aminet.net/package/util/dtype/markdown_dt_os4) |
 
-It goes to Aminet too, where
-[util/dtype/markdown_dt](https://aminet.net/package/util/dtype/markdown_dt)
-is the version for AmigaOS 3.2.
+A new version can take a day or so to appear on Aminet. The changes are
+listed in [Releases](https://github.com/Sdursun/markdown_datatype/releases).
 
 If something looks wrong, please tell me: open an issue here, or write to
 the address in the ReadMe of the package.
